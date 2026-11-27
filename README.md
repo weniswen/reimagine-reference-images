@@ -87,16 +87,20 @@ git clone https://github.com/weniswen/reimagine-reference-images.git \
 
 For clients that accept ZIP uploads, create a folder named `reimagine-reference-images` and copy `SKILL.md` and `references/` into it. Compress that folder as `reimagine-reference-images.zip`.
 
-| Assistant | Install | Invoke after attaching a reference image | Guide |
+| Assistant | Install or open | Use with a reference image | Guide |
 | --- | --- | --- | --- |
 | ChatGPT with Skills enabled | Open **Plugins → Skills → Add → Upload from your computer** and upload the skill package. | Type `@`, select `reimagine-reference-images`, then enter your ratio or brief. | [Install](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) · [Invoke](https://learn.chatgpt.com/docs/skills-and-plugins) |
 | Codex CLI or IDE extension | Use `~/.agents/skills/reimagine-reference-images/` for a personal install or `.agents/skills/reimagine-reference-images/` inside a project. | `$reimagine-reference-images 16:9` | [Codex skills](https://learn.chatgpt.com/docs/build-skills) |
 | Claude Code | Use `~/.claude/skills/reimagine-reference-images/` for a personal install or `.claude/skills/reimagine-reference-images/` inside a project. | `/reimagine-reference-images 16:9` | [Claude Code skills](https://code.claude.com/docs/en/skills) |
 | Claude (chat) | Enable code execution and file creation, then upload the ZIP through **Customize → Skills → Create skill → Upload a skill**. Enable the uploaded skill. | `Use the reimagine-reference-images skill. 16:9.` | [Claude skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |
+| Grok Build | Use `~/.grok/skills/reimagine-reference-images/` for a personal install or `.grok/skills/reimagine-reference-images/` inside a project. | Give Grok Build access to the reference and run `/reimagine-reference-images 16:9`. | [Grok Build skills](https://docs.x.ai/build/features/skills-plugins-marketplaces) |
+| Grok Chat / Grok Imagine | Open Grok Chat or Imagine. | In Chat, attach the reference and paste the [standalone request](#use-without-installing-a-skill). To generate in Imagine, ask Chat for a prompt only, then paste it into Imagine and add the reference if the prompt calls for it. | [Grok image generation](https://x.ai/grok/use-cases/image-generation) · [Image uploads and editing](https://x.ai/grok/use-cases/image-editing) |
 | Cursor | Use `.cursor/skills/reimagine-reference-images/` inside your project or `~/.cursor/skills/reimagine-reference-images/` for local personal use. | `/reimagine-reference-images 16:9` in Agent chat. | [Cursor skills](https://cursor.com/docs/skills) |
 | WorkBuddy | Open **专家·技能·连接器 → 技能 → 添加技能 → 上传技能** and import the local skill package. | `Use the reimagine-reference-images skill. 16:9.` | [WorkBuddy skills](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market) |
 | OpenClaw | Put the folder in `skills/reimagine-reference-images/` under your OpenClaw workspace. Run `openclaw skills list` to check that it loaded. | `/skill reimagine-reference-images 16:9` | [OpenClaw skills](https://docs.openclaw.ai/tools/creating-skills) |
 | Any image-capable chat without skill installation | Start a chat and attach a reference image. | Paste the [standalone request](#use-without-installing-a-skill). | |
+
+Assistants with the xAI image API connected can use Grok Imagine Image 2.0 (`grok-imagine-image-2.0`) to generate or edit images. If Grok Build has no suitable image tool, it can prepare a prompt for Grok Imagine. [Grok Imagine API documentation](https://docs.x.ai/developers/model-capabilities/imagine)
 
 ## 🚀 How to use
 
@@ -106,7 +110,7 @@ Attach an image or provide a path the assistant can access. A reference image an
 
 ### 2. Invoke the skill
 
-The examples use an `@` skill mention. Select the skill from the picker, then type the rest of the request. If your assistant uses another invocation, replace the `@` mention with the one in the installation table.
+The examples use an `@` skill mention. Select the skill from the picker, then type the rest of the request. For other skill commands, use the invocation in the installation table. For chat workflows without an installed skill, use the [standalone request](#use-without-installing-a-skill).
 
 **When you want the assistant to find the idea**, give it only the ratio. It will use the reference to choose a new subject, setting, and composition in the same broad visual category.
 
