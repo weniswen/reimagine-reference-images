@@ -1,43 +1,35 @@
 # Example Gallery
 
-These examples pair the original high-resolution reference images with generated results from real uses of the skill.
+The original reference appears on the left. The reimagined image appears on the right at the requested aspect ratio.
 
-## 1. Storybook watercolor
+## A Touch of Blue in the Wheat
 
-**Reference direction:** a gentle domestic watercolor scene with warm detail and a nostalgic illustrated-book feeling.
-
-| Reference | Reimagined result |
-| --- | --- |
-| <img src="storybook-watercolor-reference-original.png" alt="Reference: cozy illustrated domestic scene" height="260"> | <img src="storybook-watercolor-result.png" alt="Result: mother goose pulling goslings through a spring garden" height="260"> |
-
-The result carries forward the soft watercolor treatment and storybook warmth while changing the characters, action, and setting into a garden journey.
-
-## 2. Macro nature photography
-
-**Reference direction:** shallow-focus nature photography with a quiet, delicate moment and luminous natural color.
+**Impasto oil illustration · 16:9.** The raised palette-knife strokes and small focal subject carry over from the reference. A blue combine cutting through wheat replaces the rowers, and harvested rows take the place of their wake.
 
 | Reference | Reimagined result |
 | --- | --- |
-| <img src="macro-nature-reference-original.png" alt="Reference: close-up of dew-covered grass" height="260"> | <img src="macro-nature-result.png" alt="Result: glass frog leaping between wet red leaves" height="260"> |
+| <img src="blue-in-the-wheat-reference.png" alt="Two rowers in an orange boat on thickly painted green water" height="260"> | <img src="blue-in-the-wheat-result.png" alt="A blue combine harvester cutting a path through golden wheat" height="260"> |
 
-The result preserves the macro scale, shallow depth of field, and fleeting natural moment, then rebuilds the subject, action, and color contrast around a frog's leap.
+## Hot Spring Mist at Dawn
 
-## 3. Group motion in nature
-
-**Reference direction:** a group of birds moving through a pale natural scene, with layered depth and a decisive instant.
+**Cinematic landscape photography · 9:16.** A narrow beam through blue glacial ice becomes dawn light catching steam in an open volcanic basin. The vertical frame follows the vapor up from the water.
 
 | Reference | Reimagined result |
 | --- | --- |
-| <img src="underwater-motion-reference-original.png" alt="Reference: flock of pink birds in flight" height="260"> | <img src="underwater-motion-result.png" alt="Result: sea lions swimming through a kelp forest" height="260"> |
+| <img src="hot-spring-mist-at-dawn-reference.png" alt="Warm light entering a blue ice cave" height="260"> | <img src="hot-spring-mist-at-dawn-result.png" alt="Golden steam rising from a hot spring against a dark slope" height="260"> |
 
-The result translates group motion and spatial layering into an underwater environment, using cool blue water, golden kelp, and directional light.
+## Room for Two More Paws
 
-## 4. Playful animal action
-
-**Reference direction:** a candid, humorous animal scene with energetic interaction and strong color.
+**Candid pet photography · 4:5.** The dogs' easy closeness carries over as three cats crowd into a single patch of sunlight. The overhead angle lets their curled shapes play against the floor's checkerboard pattern.
 
 | Reference | Reimagined result |
 | --- | --- |
-| <img src="playful-animals-reference-original.png" alt="Reference: lively animal scene in a colorful interior" height="260"> | <img src="playful-animals-result.png" alt="Result: two fox cubs having a pillow fight in a retro motel room" height="260"> |
+| <img src="room-for-two-more-paws-reference.png" alt="Four dogs lounging on a rust-colored corduroy sofa" height="260"> | <img src="room-for-two-more-paws-result.png" alt="Three cats sharing a patch of sun on blue-and-white tiles" height="260"> |
 
-The result retains the comic physical energy and snapshot immediacy while changing the animals, action, interior, and visual story.
+## Prism Light on the Cheek
+
+**Retro beauty editorial · 9:16.** Metallic accents and a dramatic profile give way to a direct gaze, indigo lashes, and a band of refracted light. The mint backdrop and translucent amber collar keep the portrait theatrical.
+
+| Reference | Reimagined result |
+| --- | --- |
+| <img src="prism-light-on-the-cheek-reference.png" alt="A burgundy-toned beauty profile with metallic eye accents" height="260"> | <img src="prism-light-on-the-cheek-result.png" alt="A frontal beauty portrait with indigo lashes and rainbow light on one cheek" height="260"> |

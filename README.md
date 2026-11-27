@@ -10,33 +10,41 @@ Use it for content creation, creative exploration, marketing visuals, wallpapers
 
 ## 🖼️ Examples
 
-Each pair shows the reference preview on the left and the reimagined result on the right. The goal is to carry forward the reference's visual appeal while rebuilding its subject, action, environment, and recognizable arrangement.
+Each pair shows the original reference on the left and the reimagined image on the right. The aspect ratio refers to the reimagined image.
 
-### Storybook watercolor
+### A Touch of Blue in the Wheat
 
-| Reference | Reimagined result |
-| --- | --- |
-| <img src="examples/storybook-watercolor-reference-original.png" alt="Reference: cozy illustrated domestic scene" height="200"> | <img src="examples/storybook-watercolor-result.png" alt="Result: mother goose pulling goslings through a spring garden" height="200"> |
-
-### Macro nature photography
+**Impasto oil illustration · 16:9.** Thick, directional strokes carry the motion of green water into a golden wheat field, where a small blue combine cuts a path through the grain.
 
 | Reference | Reimagined result |
 | --- | --- |
-| <img src="examples/macro-nature-reference-original.png" alt="Reference: close-up of dew-covered grass" height="200"> | <img src="examples/macro-nature-result.png" alt="Result: glass frog leaping between wet red leaves" height="200"> |
+| <img src="examples/blue-in-the-wheat-reference.png" alt="Two rowers in an orange boat on thickly painted green water" height="220"> | <img src="examples/blue-in-the-wheat-result.png" alt="A blue combine harvester cutting a path through golden wheat" height="220"> |
 
-### Group motion in nature
+### Hot Spring Mist at Dawn
 
-| Reference | Reimagined result |
-| --- | --- |
-| <img src="examples/underwater-motion-reference-original.png" alt="Reference: flock of pink birds in flight" height="200"> | <img src="examples/underwater-motion-result.png" alt="Result: sea lions swimming through a kelp forest" height="200"> |
-
-### Playful animal action
+**Cinematic landscape photography · 9:16.** The ice cave's interplay of light and shadow becomes a plume of sunrise-lit steam rising from a hot spring against a dark volcanic slope.
 
 | Reference | Reimagined result |
 | --- | --- |
-| <img src="examples/playful-animals-reference-original.png" alt="Reference: lively animal scene in a colorful interior" height="200"> | <img src="examples/playful-animals-result.png" alt="Result: two fox cubs having a pillow fight in a retro motel room" height="200"> |
+| <img src="examples/hot-spring-mist-at-dawn-reference.png" alt="Warm light entering a blue ice cave" height="220"> | <img src="examples/hot-spring-mist-at-dawn-result.png" alt="Golden steam rising from a hot spring against a dark slope" height="220"> |
 
-See the [example gallery](examples/README.md) for a short explanation of what each reimagining preserves and changes.
+### Room for Two More Paws
+
+**Candid pet photography · 4:5.** A pile of lounging dogs becomes three cats sharing a small patch of sun, seen from directly above a blue-and-white tiled floor.
+
+| Reference | Reimagined result |
+| --- | --- |
+| <img src="examples/room-for-two-more-paws-reference.png" alt="Four dogs lounging on a rust-colored corduroy sofa" height="220"> | <img src="examples/room-for-two-more-paws-result.png" alt="Three cats sharing a patch of sun on blue-and-white tiles" height="220"> |
+
+### Prism Light on the Cheek
+
+**Retro beauty editorial · 9:16.** The metallic sparkle of a burgundy profile portrait becomes a stripe of prismatic light across the cheek, with indigo lashes and a mint-green backdrop.
+
+| Reference | Reimagined result |
+| --- | --- |
+| <img src="examples/prism-light-on-the-cheek-reference.png" alt="A burgundy-toned beauty profile with metallic eye accents" height="220"> | <img src="examples/prism-light-on-the-cheek-result.png" alt="A frontal beauty portrait with indigo lashes and rainbow light on one cheek" height="220"> |
+
+See the [example gallery](examples/README.md) for larger comparisons.
 
 ## ✨ What it does
 
