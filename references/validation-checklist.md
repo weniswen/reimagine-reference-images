@@ -65,11 +65,12 @@ All three must pass. Do not accept a beautiful output that fails originality, an
 - [ ] The output is not a literal synonym swap.
 - [ ] A playful, weird, Y2K, retro-futurist, game-like, camp, or rebellious reference has not been sanitized into generic premium editorial, mature portraiture, serene human-interest photography, or tasteful minimalism.
 - [ ] The result preserves the reference's level of humor, personality, audacity, or designed awkwardness.
-- [ ] The focal hierarchy is immediately readable.
+- [ ] One person, object, group, or environmental feature reads as the single visual center at thumbnail scale.
+- [ ] The tone, creative premise, subject scale, and camera language carry the relevant appeal from the current reference and the cinematic reference guide.
 - [ ] Photographic outputs show an intentional point of view through light, framing, motion, depth, reflection, or scale rather than merely resembling a plausible snapshot.
 - [ ] Landscapes do not feel gray, flat, or casually documented when the user expects a visually strong reimagining.
 - [ ] The reference's real aesthetic payoff—luminosity, intimacy, charm, texture, subject scale, palette, breathing room, or scenic openness—survives in an equivalent form.
-- [ ] Novelty does not depend on arbitrary darkness, abrasive industrial clutter, oppressive scale, a tiny isolated subject, or an oversized generic prop.
+- [ ] Dark, sparse, or exaggerated compositions have a clear visual purpose and keep the main subject legible.
 - [ ] The result passes both failure tests: it is neither `interesting but ugly` nor `beautiful but generic`.
 
 ## D. Physics and causality
@@ -84,6 +85,7 @@ For any dynamic or material interaction, trace:
 - [ ] Relative sizes, distances, clearances, capacities and camera perspective are mutually consistent; no object changes scale or geometry without cause.
 - [ ] Every suspended, leaning, stacked, carried, pulled or moving element has a believable support, attachment, balance and load path.
 - [ ] Every visible light, shadow, reflection, refraction and highlight agrees with identifiable light sources, surface shape and camera position.
+- [ ] At least one scene-motivated element can move, with a visible cue such as a gesture, lifted fabric, a wake, drifting smoke, or shifting light. Its driver and direction or progression fit the scene, and the subject remains readable.
 - [ ] Materials behave according to their state and properties: rigid objects retain structure, flexible objects bend at plausible points, fabrics drape, liquids flow, powders scatter, and wet surfaces produce consistent darkening or reflection.
 - [ ] Tools, containers, vehicles, doors, furniture and other functional objects can actually operate as shown, with plausible access, capacity, clearance and attachment.
 - [ ] Weight has a visible support path.
@@ -111,21 +113,18 @@ For any dynamic or material interaction, trace:
 ## F. Composition and density
 
 - [ ] Foreground, midground, and background are meaningful where appropriate.
-- [ ] No huge blank region weakens the image.
+- [ ] The visual center has space above, below, and on both sides at the requested aspect ratio. The frame gives movement or gaze room where appropriate. In a deliberate close-up, the essential focal features have clearance even when peripheral forms cross the frame.
 - [ ] No micro-clutter or repeated filler makes the image noisy.
 - [ ] Large and medium shapes organize the frame; the result is not a tidy repetitive layout around a purposeless blank center.
-- [ ] Color hierarchy, environmental depth and visual tension survive softness; increased originality did not produce a bland close-up or washed-out scene.
-- [ ] If necessary, people remain small and subordinate to the environment, with faces not clearly identifiable, unless the user explicitly requested otherwise; the actual image passes, not just its prompt.
-- [ ] Small figures are compositionally meaningful rather than lost in empty space. Low identifiability was not implemented by automatically repeating dim rear-facing silhouettes.
+- [ ] Subject-to-frame proportion, camera distance, and face visibility support the intended shot and current feedback. Distant, medium, and close framing each work when the focal action or expression reads at the chosen scale.
 
 ## G. Exposure and aesthetic profile
 
 - [ ] Exposure supports the reference style and required details remain readable.
-- [ ] Unless explicitly overridden, the image has immediate visual impact at full size and thumbnail scale, with a decisive focal event rather than an evenly weighted or timid composition.
-- [ ] Color is strong and purposeful: the focal area carries a saturated anchor, dominant/support/accent colors remain distinct, and the overall palette does not feel washed out.
-- [ ] Tonal or chromatic contrast clearly separates the important subject, action, or environmental mechanism from its surroundings.
-- [ ] Strong impact was achieved without blanket saturation, crushed shadows, clipped highlights, HDR, halos, or multiple competing accents.
-- [ ] Color cast is intentional and reference-supported; no accidental yellow veil or foggy cream cast.
+- [ ] The key-light direction is visible through lit and shaded sides, cast shadows, rim light, or reflections. The resulting value structure reveals form and depth.
+- [ ] The chosen palette fits the subject and reference. Readability holds in muted, pastel, monochromatic, or vivid treatments.
+- [ ] A local brightness or color difference clearly separates the main subject from the area directly behind it.
+- [ ] Highlights, shadows, and color casts are controlled so key details and material differences stay visible.
 - [ ] No visible noise, grain, compression, excessive sharpening, HDR, halo, bloom, or glow.
 - [ ] No waxy skin, plastic fur, glossy CGI material, or synthetic AI sheen.
 - [ ] Cleanup did not flatten the image into low-poly geometry, blocky large-color shapes, clay-like forms, textureless surfaces, or plastic smoothing.
@@ -133,16 +132,15 @@ For any dynamic or material interaction, trace:
 - [ ] Futuristic, Y2K, neon, and technological color are coherent and reference-supported rather than generic or muddy.
 - [ ] Colors are controlled, natural or medium-appropriate, and not muddy.
 - [ ] No unintended near-monochrome wash covers unrelated materials, especially repeated all-blue treatment across sky, shadows, clothing, and environment.
-- [ ] No gray, khaki, or low-contrast veil suppresses material color and depth.
-- [ ] Important forms remain legible at their intended scale; this does not require readable faces or prevent the environment from doing most of the visual work.
+- [ ] Important forms remain legible at their intended scale.
 
 ## H. Anatomy and object integrity
 
 - [ ] Correct number of limbs, hands, paws, fingers, wheels, straps, and supports.
 - [ ] Human actions are simple and plausible; joints, limb continuity, balance, and ground contact were visually checked. An awkward dance pose was not accepted merely for its story concept.
 - [ ] Equipment is functional and attached logically.
-- [ ] Faces and expressions are intentional and situation-appropriate.
-- [ ] Faces retain believable proportions, slight asymmetry, natural skin variation, eyelids, nostrils, ears, hairline, and lip texture rather than an AI beauty archetype.
+- [ ] Visible faces and expressions are intentional and situation-appropriate.
+- [ ] At the chosen shot scale, visible facial features retain believable proportions, slight asymmetry, and natural skin variation.
 - [ ] Portrait faces are not poreless, waxy, over-sculpted, generically glamorous, or incongruously perfect.
 - [ ] When lower face visibility was requested, the face is materially less prominent or identifiable through a physically motivated method.
 - [ ] Reduced visibility did not rely on an inferred demographic preference, face replacement, censor bar, mosaic pixelation, arbitrary blur, or malformed features.
@@ -158,7 +156,7 @@ For any dynamic or material interaction, trace:
 - [ ] Any experiment the user disliked was removed completely from later prompts and outputs.
 - [ ] The output materially changes the rejected axis rather than repeating it with different wording.
 - [ ] When the user accepted the design but requested one narrow correction, an edit lock preserved the accepted scene, composition, palette, lighting, realism, and physics unless a local change was necessary.
-- [ ] `Not my type` or similar appearance feedback was interpreted as a visibility request unless the user explicitly requested a different appearance.
+- [ ] Appearance feedback was applied to the axis the user identified, such as expression, prominence, or clarity, without inferring demographic preferences.
 - [ ] Recent outputs were checked for repeated dominant hue, exposure, setting family, camera relation, face archetype, and finish.
 - [ ] No rejected blue-heavy, dark, gray, plastic-faced, generic, or casual-snapshot treatment has silently returned.
 - [ ] The next generation used the original reference rather than a rejected output unless the user explicitly requested an edit of that output.

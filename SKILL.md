@@ -1,28 +1,32 @@
 ---
 name: reimagine-reference-images
-description: Reimagine supplied reference images into clearly original, aesthetically compelling, physically coherent raster images while preserving the reference's creative engine, style era, attitude, broad category, and real visual appeal. Use when a user wants a fresh image inspired by a Y2K, retro-futurist, game-like, weird, playful, fashion, scenic, compositional, or material reference without copying its subject, dominant recognition anchors, relational structure, environment, or arrangement; when the user requests a changed background, character, object, ecosystem, or story; or when repeated generation must control concept breadth, originality distance, feedback experiments, subject visibility or anonymity, demographic drift, environmental causality, aspect ratio, and no-text constraints.
+description: Reimagine a reference image as original artwork or a ready-to-paste prompt. Use for fresh concepts, ratio-only requests, and revisions to reimagined images.
 ---
 
 # Reimagine Reference Images
 
 Create a new image from the reference's creative logic, not from its recognizable content or arrangement. Preserve the broad category, creative engine, style era, weirdness level, and attitude unless the user explicitly requests a change. The result should feel like a fresh idea from the same visual conversation, not an unrelated polished image.
 
+Use this for visual inspiration from a style, scene, camera treatment, or material, including Y2K, retro-futurist, game-like, playful, fashion, and scenic imagery. A brief can give only a reference and aspect ratio, or specify what to retain, replace, and avoid.
+
 ## Required references
 
-Read these before planning or generating:
+Use the first three references for concept and prompt development. Use the checklist when the rendered image is available.
 
 - [references/originality-playbook.md](references/originality-playbook.md) for category preservation, transformation distance, and creative-tension patterns.
 - [references/visual-quality.md](references/visual-quality.md) for the default aesthetic profile and anti-AI-artifact rules.
-- [references/validation-checklist.md](references/validation-checklist.md) before accepting or delivering an output.
-
-Also follow the installed `imagegen` skill for tool selection, reference-image roles, generation/edit semantics, and output handling.
+- [references/cinematic-reference-guide.md](references/cinematic-reference-guide.md) for examples of shot scale, subject separation, directional light, and motion.
+- [references/validation-checklist.md](references/validation-checklist.md) for inspecting and accepting a rendered image.
 
 ## Core contract
 
 - Treat an input image as a **reference image**, not an edit target, unless the user explicitly asks to preserve and modify that exact image. A reference plus only an aspect ratio means a new reimagining in that ratio; it does not authorize a crop, resize, or outpaint of the same scene.
 - Treat explicit user criticism as a new invariant for the rest of the conversation. Do not defend, soften, or forget a rejected palette, exposure level, face treatment, composition style, or finish. Treat a suggested trial as provisional until the user accepts it; never convert an unsuccessful experiment into a permanent style rule.
 - Treat originality, desirability, and execution as independent hard gates. A beautiful, realistic output still fails when its dominant camera-subject relationship or recognizable arrangement remains too close. A structurally original output fails when it is merely normal, aesthetically weaker than the reference, or poorly executed.
-- Default to strong visual impact: build a decisive focal hierarchy, bold but controlled color, and clearly separated tonal or chromatic contrast. Reject washed-out, timid, low-contrast results even when they are technically clean. Soften this requirement only when the user explicitly requests restraint or when low contrast is indispensable to the reference's defining appeal; even then, preserve a clear focal contrast through scale, light, edge, material, or composition.
+- **One clear visual center.** Make the principal person, object, group, or scenic feature immediately recognizable at thumbnail size. Separate it from the immediate background with a deliberate difference in brightness or color. Choose saturation and overall contrast to suit the reference and scene. Soft, pastel, muted, and vivid treatments are all available.
+- **Build in visible motion potential.** Include at least one scene-motivated element that can move, such as an action, hair, fabric, smoke, rain, a water surface, flame, or changing light. Show its source, direction, or effect in the still, and keep the main subject legible.
+- **Give the key light a readable direction.** Choose a source and side, angle, or path that shapes the subject and the scene. Side light, backlight, a window, or low sun at golden hour can provide that structure.
+- **Give the subject room on all four sides.** Protect its identifying features and reserve usable space in the direction of gaze, action, or camera movement. In deliberate close-ups, use the focal area as the margin check and allow incidental foreground or nonessential anatomy to extend past the frame. Choose subject scale by shot intent.
 - Default to real-world logic. Unless the user explicitly requests fantasy, surrealism, or a changed physical law, every visible event must obey ordinary gravity, support, momentum, anatomy, animal behavior, ecology, scale, perspective, optics, illumination, reflection, material response, weather, and object function. A striking image fails when its story could not physically occur or when the scene contains unexplained contradictions. If the user requests one impossible premise, isolate that premise and keep all surrounding causes and consequences physically coherent.
 - Compare against recent outputs before each generation. Avoid repeating the same dominant hue, lighting recipe, setting family, camera relation, facial archetype, or finish unless the reference or user specifically requires it.
 - Consider environments beyond the reference before selecting a concept. Water, beach, forest, interior, or studio context is not automatically invariant; preserve it only when it carries the reference's creative engine or appeal.
@@ -34,8 +38,7 @@ Also follow the installed `imagegen` skill for tool selection, reference-image r
 - Use adaptive originality distance. Change 4–6 major dimensions by default, but do not change a dimension merely to reach a quota. Preserve the traits that explain why the reference is appealing.
 - Preserve the broad category by default: landscape stays landscape, animal imagery stays animal-led, portrait stays portrait-led, collage stays collage, and conceptual illustration stays conceptual illustration.
 - **Environment can be the complete subject.** Do not add people or animals merely to supply scale, story, movement, or a focal point. For environment-led and still-life concepts, default to no figures. Apply a removal test: if removing a proposed figure loses no essential meaning, omit it. Animal-led humor and explicitly requested human stories may retain their necessary protagonists; this is not a blanket ban on living subjects.
-- **Standing user preference: keep people visually subordinate and faces difficult to identify.** When people are necessary, use environment-led framing with small human figures, not large foreground bodies or readable portrait faces. This overrides reference-derived face scale and portrait prominence unless the user explicitly requests a close portrait or clear face. Preserve human-led storytelling through relationships rather than enlarging the person. Apply this before prompting and again to the actual output; a prompt saying “incidental face” is insufficient.
-- Low face visibility does not mean mandatory back views, silhouettes, or dim light. Prefer distance, a small side profile, or scene-motivated overlap while keeping the scene luminous and legible. Do not repeat a rejected rear-view/darkness combination under a different setting.
+- Choose face visibility and figure scale from the subject's narrative role, the relevant reference, and current feedback. A clear face, portrait close-up, profile, or distant figure can each be the right choice. When a face carries the shot, keep its expression and lighting natural and readable.
 - Prefer simple, physically natural actions. Build story through environment, light, traces of activity, and object relationships; do not invent complex dance poses or theatrical gestures solely to supply “story.”
 - Preserve visible human life stage, presentation, fashion attitude, and energy unless the user requests a demographic change. Change identity without using age, gender, or ethnicity as an originality shortcut. Never default to an older person merely to create distance. If age is unclear, use an age-neutral adult consistent with the reference.
 - Separate **subject continuity** from **subject visibility**. Preserving life stage, presentation, and attitude does not require preserving a clear face, face-dominant scale, gaze, or identifiability.
@@ -64,7 +67,7 @@ Before planning, write a compact internal ledger:
 
 Classify feedback by intent, not merely by wording. A direct rejection is binding. A positive observation can strengthen `Keep`. A speculative phrase such as `try`, `maybe`, or `this might help` belongs in `Experiment` unless the user explicitly makes it a requirement. If the user dislikes the experiment, remove it completely from later prompts.
 
-Treat “barely acceptable” as a direction to increase originality, not an approved template. Praise for one idea (such as jellyfish) does not approve its industrial staging, lighting, people, or later variants. Preserve that idea while redesigning the rejected execution.
+When feedback asks for more originality, increase the distance from the reference. If the user endorses one element, preserve that element and redesign the parts they rejected.
 
 When feedback follows a failed generation, return to the original reference by default. Do not use the rejected output as the next reference unless the user asks to edit that exact result. Change the root scene or lighting decision that caused the failure instead of appending a longer negative-prompt list.
 
@@ -74,6 +77,8 @@ When the user explicitly accepts the concept and attaches or names the generated
 
 ### 1. Classify the reference
 
+Use an image you can inspect. If the attachment or file is inaccessible, ask for an accessible upload. If the session cannot inspect images, ask for a description, state that the concept is based on it, and leave visual review for a session with image access. For a narrow edit, identify the specific image to preserve and modify.
+
 Identify:
 
 - category and medium;
@@ -81,9 +86,9 @@ Identify:
 - face scale, visibility, gaze, occlusion, identifiability, and whether appearance is central or incidental;
 - environment skeleton;
 - spatial topology, boundaries, support surfaces, and any upstream/downstream or inside/outside relationship;
-- camera/viewpoint and composition;
-- lighting, palette logic, material language, style era, and subculture signals;
-- motion, force, humor, weirdness, or visual-tension level;
+- camera height, distance, viewing angle, subject-to-frame proportion, edge room, and foreground/background depth;
+- key-light source and direction, shadow/highlight structure, palette logic, material language, style era, and subculture signals;
+- visible action or motion cues, what drives them, and the image's humor, weirdness, or visual-tension level;
 - the one creative mechanism that makes the image memorable.
 
 Do not equate the mechanism with a literal object. For example, "a character connected to many clippings" may really mean "an individual under pressure from an external information system."
@@ -102,6 +107,8 @@ Select 3–6 traits worth carrying forward. Include at least one creative mechan
 - irregular torn-paper rhythm;
 - one subject suspended in a decisive instant;
 - calm reflective-versus-solid visual rhythm.
+
+Use the cinematic reference guide to choose a few compatible visual decisions for the current shot. Match their purpose to the brief and preserve the current reference's defining medium and attitude.
 
 Write one short lock statement: `Keep <creative engine, style era, attitude>; change <literal content and recognizable arrangement>.` Treat it as an invariant during prompting and iteration.
 
@@ -172,21 +179,20 @@ For concept-driven references, retain an equivalent level of joke, contradiction
 
 Apply a **not-merely-normal gate**. The concept must contain at least one meaningful mechanism appropriate to the source: interaction, contradiction, transformation, directional force, discovery, causal event, or unusual spatial rule. Do not force surrealism or melodrama when a quieter visual mechanism would preserve the reference better.
 
-Apply an **appeal-preservation gate**. Name what made the reference attractive—such as luminosity, intimacy, subject scale, facial charm, softness, palette elegance, tactile medium, playfulness, or scenic openness—and carry an equivalent quality into the new setting. Cross-environment imagination should expand the world without sacrificing the image's emotional and aesthetic payoff. Unless the user explicitly asks for restraint, strengthen the new image with a dominant visual event, saturated focal color, and clear value or hue separation rather than reproducing a weak or washed-out rendering.
+Apply an **appeal-preservation gate**. Name what made the reference attractive—such as luminosity, intimacy, subject scale, facial charm, softness, palette elegance, tactile medium, playfulness, or scenic openness—and carry an equivalent quality into the new setting. Cross-environment imagination should expand the world without sacrificing the image's emotional and aesthetic payoff. Give the result an instantly readable focal event and use local value or color separation at the palette intensity that best serves the shot.
 
 For photographic references, name the intentional photographic decision: decisive light, camera relation, foreground anchor, motion behavior, spatial compression, or another clear point of view. Reject concepts whose only claim to realism is that they resemble a casual phone snapshot.
 
-### 4a. Control subject visibility without demographic substitution
+### 4a. Set subject visibility and verify physical causality
 
-First apply the figure-necessity test. If people are needed, apply the standing small-figure, low-identifiability preference even when the latest request only gives a ratio. Define the person-to-environment scale and face visibility before choosing the camera. Do not invent a fixed percentage as a user requirement; judge the rendered composition.
+Apply the figure-necessity test in environment-led scenes. If people are present, define who leads the composition, how much of the frame they occupy, and whether expression, silhouette, gesture, or environmental scale carries the shot. Use the intended camera distance and the rendered composition to judge scale and visibility.
 
-When reducing visibility while keeping an accepted concept:
+When the brief calls for reduced visibility:
 
 - preserve the accepted action, palette, environment, lighting, realism, and compositional energy unless the requested visibility change requires a local adjustment;
 - reduce identifiability through a physically motivated side/back angle, smaller face scale, hair, gesture, crop, shadow, reflection, refraction, foreground overlap, or a concept-relevant prop;
 - keep the person expressive through posture, action, clothing, color, and force response rather than relying on a readable face;
-- prefer designed occlusion over censor bars, mosaic pixelation, arbitrary blur, masks, or face replacement unless the user explicitly requests one;
-- do not translate `not my type` into an assumed demographic preference. Ask only if the user actually wants a different appearance rather than lower visibility.
+- prefer designed occlusion over censor bars, mosaic pixelation, arbitrary blur, masks, or face replacement unless the user explicitly requests one.
 
 For a narrow edit of an accepted image, use the supplied generated image as the edit target and state invariants explicitly: `change only face presentation; keep scene, framing, pose, clothing, palette, light, materials, shadows, and physics unchanged.` Make the correction visibly meaningful without letting the whole image drift.
 
@@ -203,24 +209,24 @@ For every scene, also run a compact **real-world plausibility audit** before pro
 Use the defaults in `references/visual-quality.md`, but let intentional reference style override taste defaults. In particular:
 
 - preserve intentional Y2K color, retro-digital texture, futuristic lighting, flash photography, chromatic contrast, or awkward styling when those are part of the style fingerprint;
-- pursue immediate visual impact through one dominant focal event, strong color presence, and crisp value or chromatic separation without blanket saturation, crushed shadows, clipped highlights, or competing accents;
+- use one focal event with clear subject/background separation, directional light, a visible source of motion, and space at each edge. Let the shot determine the palette intensity and degree of facial detail;
 - use rich layers and meaningful visual anchors without micro-clutter;
 - distinguish intentional era texture and synthetic material language from accidental noise, plastic artifacts, HDR, or incoherent glow;
 - choose scenes and materials that can satisfy these constraints instead of merely listing negative words.
 - prevent cross-output palette collapse: do not repeatedly cover the sky, environment, clothing, and shadows with the same hue;
-- when a face is visible at the chosen scale, keep it human rather than idealized; do not enlarge it or force readable eyes to demonstrate realism;
-- distinguish natural photography from flat documentation. When the reference or feedback calls for a stronger image, create authorship through light, framing, depth, or a natural event rather than through saturation, HDR, or beauty retouching.
+- when a face is visible, render its features, expression, skin, and lighting at the chosen shot scale;
+- give photographic scenes a clear point of view through light, framing, depth, or a natural event.
 - audit every prominent prop for both function and visual fit. Do not add an ugly or generic catch-all object solely to make an action legible; integrate the support, receptacle, tool, or container into the concept's material and compositional language.
 - interpret cleanliness instructions proportionally. Remove noise, dirt, and purposeless micro-detail while retaining organic surface variation, medium character, depth, and gracefully irregular forms. Do not collapse a photographic, painterly, or plush reference into smooth low-poly CGI.
 
 ### 6. Build the generation prompt
 
-Use this compact structure:
+Use this structure as a planning template. Populate only the fields relevant to the brief. Turn internal analysis into concrete visual instructions and remove unused fields and placeholders before passing the prompt to a generator or the user.
 
 ```text
 Use case: <taxonomy slug>
 Asset type: <image type and aspect ratio>
-Input images: Image 1 is an inspiration reference only; do not edit or reproduce it.
+Input images: <identify only the images the generator will receive and label each as inspiration reference, edit target, or supporting input>
 Feedback ledger: Rejected <binding dislikes>; Keep <accepted qualities>; Experiment <provisional trial only>; Vary <recently overused choices>
 Recent-output variation: <overused palette, exposure, setting, face, or finish to avoid repeating>
 Style fingerprint to retain: <3–6 traits including creative mechanism, era/style, attitude>
@@ -230,13 +236,14 @@ Concept mechanism: <interaction, contradiction, transformation, force, discovery
 Scene/backdrop: <new or reconstructed setting at the selected originality distance>
 Subject continuity: <reference-aligned life stage, presentation, energy, or explicitly pure landscape; no unjustified demographic shift>
 Figure necessity: <none by default for environments/still life; if present, indispensable role and removal-test result>
-Subject visibility and scale: <if figures are necessary, small and subordinate, faces not clearly identifiable>
+Subject visibility and scale: <focal subject's frame occupancy; for people, face clarity, expression, and pose appropriate to the shot>
 Palette/material transformation: <source recognition bundle -> new hue, surface and light response>
 Subject: <new identity or explicitly pure landscape>
 Style/medium: <preserved broad category, newly interpreted>
-Composition/framing: exact <ratio>; <new camera and hierarchy>
-Lighting/mood: <reference-consistent natural, flash, colored, or designed light>
-Color palette: <bold, controlled palette with saturated focal color and clear hue/value contrast; identify dominant, supporting, and accent colors>
+Composition/framing: exact <ratio>; <shot size, camera height/angle, focal hierarchy, depth, room on all four edges and in the direction of movement or gaze>
+Lighting/mood: <key source and direction; visible effect on the subject, shadow side, and spatial layers>
+Color palette: <scene-appropriate tone and saturation; local value or color difference that separates the subject>
+Motion potential: <specific element, physical driver, direction or progression, and visible cue in the still>
 Physical realism: <support, gravity, contact, force, material response, expression>
 Real-world plausibility: <species/habitat or subject/setting compatibility; behavior; scale; perspective; light sources; shadows/reflections; object function; cause and visible consequence>
 Environmental causality: <source, direction, boundary, transition, consequence, dissipation; spatial zones agree>
@@ -246,21 +253,25 @@ Perceptual transformation: <valued effect; original cause -> new cause; dominant
 Recognition anchors to break: <dominant anchor bundle that must not survive>
 Preservation lock: <for an accepted-image edit only; successful axes that must remain unchanged>
 Quality constraints: <cleanliness and exposure requirements without unwanted flattening, low-poly simplification, or plastic smoothing>
-Constraints: retain the style fingerprint; do not convert the result into generic premium editorial or serene human-interest imagery; no typography, logos, watermark, or unrequested people
+Constraints: retain the style fingerprint; avoid generic styling and unrequested people; apply the no-text and no-branding default unless the user explicitly requests otherwise
 Avoid: <reference-specific copied elements plus known visual dislikes>
 ```
 
-Label every image role explicitly. Use the built-in image generation tool by default. Include only the smallest number of recent images needed to pass every reference.
+When the tool takes text only, translate the reference's visual qualities into a self-contained description. For an exact-image edit, the target image is essential. Use an editor that accepts it, or provide the prompt with directions to attach that target manually.
 
-### 7. Generate and inspect
+### 7. Choose how to deliver, then inspect rendered images
 
-Inspect the actual output rather than trusting the prompt. Repeat Step 3a on the rendered image: inspect the subject alone, the environment without the subject, and the whole relationship graph. Reject any surviving dominant unlocked bundle, even if other changes succeeded. Check:
+- **Generate or edit when the user asks for an image and a suitable tool is available.** Use the user's chosen tool if it supports the request. When the user leaves the choice open, use a suitable native or connected image tool. In Codex, prefer built-in ImageGen when available and follow the `imagegen` skill if installed. Use the tool's actual input limits and settings for reference images, edits, and aspect ratio. If a tool accepts only text, use the visual description for new generation when that meets the brief.
+- **Deliver a ready-to-paste prompt** when the user asks for prompt only or when a suitable image tool is unavailable or fails. Give the concept or edit goal in one sentence and a complete prompt in a copyable text block. Include the requested ratio in the prompt and give any separate ratio setting or image-upload roles outside the block. Preserve the user's constraints and carry forward applicable no-text and originality defaults. If the current tool cannot meet a required ratio or edit constraint, identify the missing capability and give the prompt for a tool that can.
+- **Review when the rendered image is accessible.** Open the result if available. If the tool returns a result you cannot inspect, share the available output and invite the user to attach it for review. If you delivered a prompt, apply the same checks when the user brings back a render.
+
+For a fresh reimagining, repeat Step 3a on the rendered image to inspect the subject alone, the environment without the subject, and the whole relationship graph. Reject any surviving dominant unlocked bundle, even if other changes succeeded. For a narrow edit, compare the result with the edit target and verify both the requested change and the preservation lock. Apply the relevant checks below.
 
 - category and aspect ratio;
 - style-fingerprint fidelity and adaptive originality distance as separate judgments from visual quality;
 - dominant recognition anchors and the full relational signature, not only the number of changed axes;
 - subject continuity and absence of unjustified age, gender, ethnicity, or attitude drift;
-- actual person-to-environment scale and face identifiability against the standing preference, without crude censoring, mandatory rear views, or demographic substitution;
+- actual person-to-environment scale and face visibility against the shot intent and current feedback;
 - replacement of the literal identity, objects, and any selected setting axes;
 - creative, weird, playful, or scenic strength at the reference's intensity level;
 - concept breadth and whether the selected idea is more than a subject or pose moved to a new backdrop;
@@ -268,23 +279,26 @@ Inspect the actual output rather than trusting the prompt. Repeat Step 3a on the
 - physical causality;
 - scene-level continuity across fluid, wave, weather, fire, smoke, lighting, reflection, and aftermath zones;
 - prominent-prop necessity, function, material fit, and compositional contribution;
-- composition and information density: meaningful layers, color hierarchy and visible tension without decorative clutter or purposeless empty space;
+- one instantly identifiable visual center at thumbnail scale, with local value or color separation;
+- subject clearance on all four sides and room for the intended motion or gaze. For a close-up, inspect clearance around the visual center and its identifying features;
+- at least one visible, scene-motivated motion cue with consistent direction or progression;
+- a readable key-light direction with highlights, shadows, and material response that support the scene's depth;
 - figure necessity, changed palette/material bundle, and mechanism diversity across recent outputs;
 - exposure, texture, palette, and AI artifacts;
 - compliance with the feedback ledger and meaningful variation from recent outputs;
 - portrait facial specificity and human irregularity, when a face is present;
 - intentional photographic authorship rather than gray, flat, casual snapshot composition;
-- absence of text and branding.
+- compliance with the default of no text and branding or with the user's explicit text or branding requirements.
 
 Use `references/validation-checklist.md`. Reject a technically polished result if it has become a generic portrait, generic human-interest image, generic landscape, or unrelated aesthetic. If any critical check fails, regenerate with one targeted correction while restating all invariants.
 
-Run a three-gate acceptance decision:
+Run a three-gate acceptance decision on fresh reimaginings:
 
 1. **Originality gate:** Does the result have a distinct dominant relationship and arrangement at thumbnail scale?
 2. **Desirability gate:** Is the concept genuinely compelling and aesthetically successful on the reference's terms—not merely normal, arbitrary, or ugly?
 3. **Execution gate:** Is it physically coherent, feedback-compliant, readable, and artifact-free?
 
-All three gates must pass. Never let novelty excuse weak aesthetics or let beauty excuse failed originality. Unless explicitly overridden, the desirability gate also fails when the rendered image lacks immediate visual impact, strong color presence, or clear contrast at thumbnail scale. The execution gate fails whenever the actual output violates real-world logic, even if the prompt described correct physics.
+All three gates must pass. The desirability gate requires a clear visual center at thumbnail scale and a camera, palette, and creative premise that carry the intended appeal. The execution gate requires believable physics and visible evidence of the planned subject separation, motion cue, light direction, and framing room.
 
 When a user rejects an output, identify the single root cause first: concept, recognition-anchor bundle, relational similarity, physical topology, prop design, palette system, exposure, camera relation, subject visibility, face rendering, or finish. Redesign that cause. If the same failure repeats, change the scene design or medium strategy; do not merely intensify adjectives such as `brighter`, `more realistic`, or `less AI`.
 
@@ -294,8 +308,8 @@ State:
 
 - the style fingerprint retained;
 - the major dimensions changed;
-- the requested ratio and no-text status;
-- any requested subject-visibility treatment and how it was achieved without demographic substitution;
-- the generation mode and saved path only when the asset is workspace-bound.
+- the ratio and text constraints. Verify the rendered ratio from image dimensions when available, and distinguish requested settings from verified output;
+- any requested subject-visibility treatment and how the prompt or rendered image addresses it;
+- what was delivered and whether an image was inspected. Give a saved path for a workspace-bound asset.
 
-Do not justify weak similarities as inspiration. If the output remains too close, visually weak, physically inconsistent, noisy, dark, or aesthetically off-profile, revise it first.
+Revise a rendered image that fails its applicable checks before presenting it as final.

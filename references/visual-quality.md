@@ -21,14 +21,13 @@ Do not automatically convert distinctive references into premium editorial photo
 
 Unless the reference intentionally calls for a different treatment, create images that are:
 
-- clean, bright, clear, and naturally exposed;
-- visually striking at first glance, with a decisive focal hierarchy and a dominant visual event;
-- boldly colored through controlled saturation, distinct local colors, and a deliberate dominant/support/accent system;
-- high in readable tonal or chromatic contrast, with important forms clearly separated from their surroundings;
+- clearly and intentionally exposed for the scene;
+- legible at first glance, with one recognizable focal subject, group, or event separated from its surroundings by a local brightness or color difference;
+- lit from a readable direction, with distinct lit and shaded surfaces that reveal form and depth;
+- framed with room on all four sides of the visual center and with a visible, scene-motivated element that can move;
+- graded to match the scene, with a palette that can range from quiet, pastel, or muted to vivid;
 - rich in meaningful layers without decorative overload;
 - materially believable and free of waxy or plastic surfaces;
-- colorful in a controlled, natural system;
-- visually confident, with a clear focal hierarchy;
 - aesthetically appealing on the reference's own terms, with its luminosity, intimacy, charm, tactile quality, or scenic openness translated rather than discarded;
 - free of generic AI aesthetics.
 
@@ -56,7 +55,7 @@ Identify the reference's **appeal ledger** before changing the world: exposure a
 
 - Preserve an equivalent payoff in the new environment; originality should widen the idea, not erase why the source was attractive.
 - Reject novelty created mainly through dark industrial clutter, abrasive surfaces, oppressive machinery, tiny subjects lost in purposeless empty space, muddy exposure, or a giant generic device unless reference-led.
-- Keep the intended focal hierarchy readable. In environment-led scenes the environment is the primary subject; small human figures can carry a story without becoming large or facially identifiable.
+- Keep the intended focal hierarchy readable. In environment-led scenes, a specific landform, light event, or spatial relationship can lead. Give any people a scale and degree of facial detail that fit their role.
 - For portraits, avoid the two easy failures: a beautiful but generic model in a changed location, and a distinctive mechanism whose harsh staging makes the person or image unattractive.
 - Judge the actual result at full view and thumbnail scale. `Interesting but ugly` and `beautiful but normal` both require redesign.
 
@@ -68,14 +67,13 @@ Avoid by default:
 - oversharpening, crunchy microtexture, artificial clarity, HDR, halos, bloom, glow;
 - waxy skin, plastic fur, glossy CGI rock, vegetation, paper, fabric, or ceramics;
 - generic or incoherent cyberpunk, futuristic neon, and technological blue-purple-green mixing when unsupported by the reference;
-- yellow cast, golden veil, warm haze, foggy cream filter, or muddy brown grading;
-- dark blocked foregrounds paired with bright skies;
+- unintended color casts or haze that erase material differences and depth;
+- blocked foregrounds that obscure essential details;
 - huge blank skies, empty ground, or small figures lost in purposeless emptiness (not deliberate environment-led scale);
 - repeated decorative elements, perfect duplication, dense particles, or confetti detail;
 - every object emitting light or every surface competing for attention.
 - repeated near-monochrome blue treatment across unrelated outputs;
 - underexposed faces, blocked clothing, or a bright environment that leaves the subject muddy;
-- gray or khaki veils that flatten local color and depth;
 - idealized synthetic faces with poreless skin, beauty-filter symmetry, glossy lips, enlarged eyes, pinched noses, or generic influencer features;
 - technically realistic but visually unintentional photography that feels like a casual phone snapshot.
 
@@ -86,7 +84,7 @@ Natural blue, green, or purple may appear. Coherent synthetic neon mixing and te
 Do not rely on "no noise" alone. Remove likely noise sources from the concept:
 
 - avoid combining gravel, dense leaves, seaweed, spray, particles, and rough rock across the whole frame;
-- avoid deep caves, dark forests, and other high-dynamic-range scenes unless bright exposure is essential to the request;
+- in high-dynamic-range scenes, position the light and camera so the important forms and shadows stay readable;
 - use large readable planes as buffers: calm water, sand, walls, sky, broad fabric, or architectural surfaces;
 - keep those planes materially and spatially convincing rather than uniformly smooth or low-poly;
 - keep fine texture local to focal materials;
@@ -94,17 +92,11 @@ Do not rely on "no noise" alone. Remove likely noise sources from the concept:
 
 ## Exposure and color
 
-- Prefer reference-consistent light. Use neutral daylight only when the source or concept supports it; retain direct flash, colored studio light, screen light, or synthetic futuristic light when style-defining.
-- Keep whites neutral and shadows open/readable.
-- Use one strong main palette plus a few separated accents. Give the focal subject or event a saturated color anchor and make adjacent hues or values distinct enough to read immediately at thumbnail scale.
-- Default to bold color and pronounced, intentional contrast. Avoid timid midtone-only palettes, weak subject/background separation, and pastel or gray washes that drain energy from the image.
-- Create contrast through light/dark structure, complementary or temperature separation, material response, scale, or edge hierarchy. Do not equate impact with blanket saturation, crushed blacks, clipped highlights, HDR, or neon on every surface.
-- When the user explicitly requests subtle, muted, misty, or low-contrast treatment, honor it while retaining one clear focal contrast through composition, edge, scale, material, or a restrained accent color.
-- Avoid default golden hour; use it only when the reference or user requires it.
-- Preserve color contrast without resorting to teal-orange or neon complementary grading.
-- Distribute color by material and depth rather than washing the entire frame with one hue.
-- Judge dominant color across the complete image, not only the named palette. If sky, shadows, clothing, and architecture all converge on one hue unintentionally, redesign the scene.
-- Avoid using desaturation as a shortcut to realism. Natural images still need separated greens, skin tones, sky colors, and material neutrals.
+- Choose the light source and its direction before prompting. Side light can describe relief, backlight can pick out translucent edges, and low sun at golden hour can draw long shadows. Window light, studio light, flash, screen light, and light through water can work when their direction is legible and the treatment fits the scene.
+- Read the actual result for a consistent lit side, shadow side, highlight placement, and separation between spatial layers. Ambient or fill light can soften this structure and keep essential detail readable.
+- Choose color temperature, saturation, and overall contrast according to the reference and scene. Useful options include pale pastel, earth tones, warm dusk, cool overcast, monochromatic color, and vivid local accents.
+- At thumbnail scale, compare the main subject with the area directly behind it. Use a brightness difference or a hue difference to keep its identifying forms easy to read, including in a softly graded scene.
+- Keep color differences and light response coherent with each material and depth plane. Review casts and repeated grading in the whole image so the selected palette serves the scene.
 
 ## Photographic authorship
 
@@ -113,21 +105,23 @@ For photographic outputs, require at least one intentional visual decision beyon
 - a decisive or directional light event;
 - a strong foreground anchor or leading path;
 - an expressive camera-to-subject relation;
-- controlled motion against a stable subject;
+- a scene-motivated motion cue, such as a moving gesture, shifted cloth, wind-driven vegetation, drifting smoke, droplets, ripples, or reflected light;
 - layered atmospheric or ecological depth;
 - a meaningful reflection, reveal, scale contrast, or spatial compression.
 
 Do not add all of these at once. Use the smallest set that gives the image a clear point of view. Reject flat eye-level documentation, weak central framing, and uniform overcast light when they make the result feel accidental. Do not compensate with HDR, excessive saturation, fake sun rays, or stock-photo gloss.
 
+Plan at least one visible motion cue in every scene. Choose the driver, what responds, and where that response can travel or develop. The evidence can be a held gesture, lifted hem, bent grass, a ripple, a changing reflection, or local directional blur. Keep the subject recognizable when an effect or foreground layer crosses it.
+
 ### Story and dreamlike atmosphere
 
 A concept title or explanation is not evidence of a story. Require a visible relationship, trace, tension, or consequence that reads without the caption. Prefer environmental storytelling and simple natural actions over a prominently posed performer.
 
-When dreamlike beauty is requested, design coherent light, depth, material, scale, and visual rhythm. Do not assume that brighter exposure, smooth white architecture, large glowing animals, and a visitor pointing upward produce beauty or narrative. This aquarium treatment was rejected as generic. The later large foreground dancer also failed: complex limbs and a readable face violated the standing preference. Neither is an accepted template. Retain a praised motif without inheriting rejected staging; do not make aquarium, pastel, or dreamlike styling a universal requirement.
+When dreamlike beauty is requested, design coherent light, depth, material, scale, and visual rhythm. Give the scene a specific spatial or causal event. Retain a praised motif while redesigning the staging that weakened it.
 
 ## Portrait face realism
 
-These checks apply to whatever facial detail is naturally visible; they do not authorize increasing face scale or identifiability against the standing preference.
+Choose how much of the face to show based on shot size, expression, story, and current feedback. Apply these checks to the detail visible at the chosen scale.
 
 - Preserve human specificity: natural facial proportions, slight asymmetry, believable eyelids and nostrils, real hairline and ears, subtle skin variation, and context-appropriate expression.
 - Keep skin texture visible but restrained. Avoid both poreless smoothing and exaggerated pores or blemishes.
@@ -137,7 +131,7 @@ These checks apply to whatever facial detail is naturally visible; they do not a
 
 ### Intentional face de-emphasis
 
-A realistic person does not require a clearly readable face. Low identifiability and small figure scale are defaults for this skill unless explicitly overridden:
+When the intended shot or user feedback calls for less facial detail:
 
 - keep anatomy, skin, hair, light, and occlusion realistic in the visible fragments;
 - move expression into posture, action, clothing, gesture, and environmental response;
@@ -152,7 +146,7 @@ Do not change demographics merely to make the subject more appealing. `Less clea
 - Natural realism does not require a gray, flat, casual snapshot finish.
 - Build depth with a foreground entry, midground flow, and background destination when the scene supports them.
 - Use a real scenic mechanism such as clearing weather, reflected light, wind, mist, hydrology, or an unusual ecological rhythm when a calm scene needs distinction.
-- Keep color vivid enough to separate materials, but let light and composition create impact. Do not solve dullness with blanket warmth, saturation, or default golden hour.
+- Use directional light, local brightness or hue differences, and depth to separate terrain, atmosphere, and the scenic center. Let the setting determine color intensity.
 - Reject a landscape that is technically plausible yet lacks a focal hierarchy, directional light, discovery, or an authored spatial rhythm.
 
 ## Physical continuity and natural-process logic
@@ -183,11 +177,13 @@ Environment-led does not mean an environment plus a few token people. A complete
 
 Avoid resolving originality with a dull new subject: evenly arranged tables around a blank center, a pale animal close-up, or a generic empty venue may be different but aesthetically weaker. Build meaningful large/medium/small forms, overlaps, viewpoint, directional light and coherent color contrast. Tension can be compositional or temporal; danger, exaggerated action and a protagonist are unnecessary. Do not add clutter merely to fill space.
 
-Use color to organize attention: preserve separation of materials and a deliberate dominant/accent relationship. “Soft and dreamy” can still have vivid focal color and readable depth. Optical softness should come from plausible focus, motion or reflected light, not a flat pastel wash or haze over the entire image. Change the characteristic hue AND surface response when both are recognition anchors; velvet-to-thin-translucent, matte-to-reflective, or another physically fitting change may work, but never force one material recipe onto every subject.
+Use a local brightness or color difference to organize attention and retain material depth, including in a soft or pastel palette. Motivate optical softness through focus, motion, atmosphere, or reflected light. Change the characteristic hue and surface response when both are recognition anchors. Choose replacements that fit the subject, such as thin translucent fabric in place of velvet or a reflective surface in place of a matte one.
 
 ## Composition density
 
 Use meaningful foreground, midground, and background anchors when the category supports depth. Do not fill space merely to avoid emptiness.
+
+Check the proposed frame at its intended aspect ratio. Leave usable space above, below, and on both sides of the visual center, with extra lead room for movement or gaze when helpful. In a close or macro shot, protect the features essential to recognition and action and let peripheral forms cross the frame when the composition calls for it. Use [the cinematic reference guide](cinematic-reference-guide.md) to compare how wide, medium, and close frames handle subject scale and edges.
 
 - Landscape: enrich with terrain, hydrology, vegetation, weather, and natural landmarks; do not add people by default.
 - Animal: keep one clear animal subject and enough environmental evidence for behavior and physics.

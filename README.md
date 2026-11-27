@@ -1,6 +1,6 @@
 # 🎨 Reimagine Reference Images
 
-*Last updated: September 22, 2026*
+*Last updated: November 27, 2026*
 
 An AI skill for turning reference images into fresh visual concepts. It draws inspiration from their style, camera angles, lens characteristics, color relationships, lighting, and composition, then reinterprets those qualities through new subjects, settings, and visual stories.
 
@@ -63,23 +63,13 @@ The skill focuses on image artwork. Add final headlines, captions, and layout el
 
 ## 🧰 Compatibility and requirements
 
-The creative workflow can be adapted to agents that support the [Agent Skills format](https://agentskills.io/home), including [Claude Code](https://code.claude.com/docs/en/skills). Format support alone does not provide image-generation capabilities.
+The same skill folder follows the [Agent Skills format](https://agentskills.io/home). Give the assistant a reference image it can inspect. It can then generate or edit an image with a compatible tool, or give you a ready-to-paste prompt for an external generator. Codex uses its built-in ImageGen by default when available. Image inputs, editing, and supported ratios depend on the tool in your session.
 
-**The current integration targets Codex.** `SKILL.md` refers to the installed `imagegen` skill and a built-in image-generation tool; `agents/openai.yaml` supplies Codex interface metadata. Other agents require equivalent image tools and adaptations to those tool-specific instructions. End-to-end generation in other agents has not been verified for this repository.
-
-To run the full workflow, you need:
-
-- An agent that can read the skill and its reference files, inspect input images, and review generated results.
-- An image-generation/editing tool connected to that agent. For the current Codex integration, the `imagegen` skill must also be available; it is not included here.
-- At least one reference image, attached to the conversation or accessible as a local file.
-
-Installing this repository adds workflow instructions; it does not install an image model or enable image-generation access. Output quality and supported image dimensions depend on the connected tool.
+The installation paths below follow the assistants' documentation. Installation and image generation have yet to be tested end to end on every listed assistant.
 
 ## 📦 Installation
 
-### Codex
-
-For a personal installation on macOS or Linux, clone this repository into your user skills directory:
+Keep `SKILL.md` and `references/` together in a folder named `reimagine-reference-images`. `agents/openai.yaml` is optional interface metadata for Codex. For a folder-based install, clone or copy the skill into the directory in the table. These commands install it for your Codex user on macOS or Linux.
 
 ```sh
 mkdir -p ~/.agents/skills
@@ -87,45 +77,45 @@ git clone https://github.com/weniswen/reimagine-reference-images.git \
   ~/.agents/skills/reimagine-reference-images
 ```
 
-Alternatively, download the repository and place its contents in a folder named `reimagine-reference-images` under `~/.agents/skills/`. Keep `SKILL.md`, `agents/`, and `references/` together.
+For clients that accept ZIP uploads, create a folder named `reimagine-reference-images` and copy `SKILL.md` and `references/` into it. Compress that folder as `reimagine-reference-images.zip`.
 
-For a project-specific installation, use `.agents/skills/reimagine-reference-images/` inside that project instead. See the [official Codex skills documentation](https://learn.chatgpt.com/docs/build-skills) for supported skill locations and setup details.
-
-### Other agents
-
-Place the skill folder in the location supported by your agent and keep `SKILL.md` and `references/` together. Adapt the `imagegen` dependency and built-in generation instructions to your agent's actual image tools before running the full workflow. Use that agent's own skill invocation syntax; the examples below use Codex's `$reimagine-reference-images` syntax.
+| Assistant | Install | Invoke after attaching a reference image | Guide |
+| --- | --- | --- | --- |
+| ChatGPT with Skills enabled | Open **Plugins → Skills → Add → Upload from your computer** and upload the skill package. | Type `@`, select `reimagine-reference-images`, then enter your ratio or brief. | [Install](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) · [Invoke](https://learn.chatgpt.com/docs/skills-and-plugins) |
+| Codex CLI or IDE extension | Use `~/.agents/skills/reimagine-reference-images/` for a personal install or `.agents/skills/reimagine-reference-images/` inside a project. | `$reimagine-reference-images 16:9` | [Codex skills](https://learn.chatgpt.com/docs/build-skills) |
+| Claude Code | Use `~/.claude/skills/reimagine-reference-images/` for a personal install or `.claude/skills/reimagine-reference-images/` inside a project. | `/reimagine-reference-images 16:9` | [Claude Code skills](https://code.claude.com/docs/en/skills) |
+| Claude (chat) | Enable code execution and file creation, then upload the ZIP through **Customize → Skills → Create skill → Upload a skill**. Enable the uploaded skill. | `Use the reimagine-reference-images skill. 16:9.` | [Claude skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |
+| Cursor | Use `.cursor/skills/reimagine-reference-images/` inside your project or `~/.cursor/skills/reimagine-reference-images/` for local personal use. | `/reimagine-reference-images 16:9` in Agent chat. | [Cursor skills](https://cursor.com/docs/skills) |
+| WorkBuddy | Open **专家·技能·连接器 → 技能 → 添加技能 → 上传技能** and import the local skill package. | `Use the reimagine-reference-images skill. 16:9.` | [WorkBuddy skills](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market) |
+| OpenClaw | Put the folder in `skills/reimagine-reference-images/` under your OpenClaw workspace. Run `openclaw skills list` to check that it loaded. | `/skill reimagine-reference-images 16:9` | [OpenClaw skills](https://docs.openclaw.ai/tools/creating-skills) |
+| Any image-capable chat without skill installation | Start a chat and attach a reference image. | Paste the [standalone request](#use-without-installing-a-skill). | |
 
 ## 🚀 How to use
 
 ### 1. Add a reference image
 
-Attach an image or provide its local file path. Tell your agent what you like about it and any requirements for the new image, such as aspect ratio, subject matter, or intended use.
+Attach an image or provide a path the assistant can access. A reference image and an aspect ratio are enough to get started.
 
 ### 2. Invoke the skill
 
-Start with a simple request:
+The examples use an `@` skill mention. Select the skill from the picker, then type the rest of the request. If your assistant uses another invocation, replace the `@` mention with the one in the installation table.
+
+**When you want the assistant to find the idea**, give it only the ratio. It will use the reference to choose a new subject, setting, and composition in the same broad visual category.
 
 ```text
-Use $reimagine-reference-images to create a new image inspired by the
-attached reference. Keep its playful mood and visual energy, but
-reimagine the subject, setting, and composition. Use a 16:9 aspect
-ratio and include no text.
+@reimagine-reference-images 16:9
 ```
 
-For more control, specify what should stay and what should change:
+**When you have a direction in mind**, give the ratio and the decisions you want to make yourself.
 
 ```text
-Use $reimagine-reference-images with the attached reference.
-
-Purpose: an editorial illustration.
-Keep: the Y2K attitude, tactile materials, and absurd humor.
-Change: the main subject, its interaction with the environment,
-and the camera angle.
-Avoid: the original prop arrangement and recognizable silhouette.
-Format: 4:5, with no text or logos.
+@reimagine-reference-images 4:5
+Set the scene in a late-night laundromat with an unbranded vending
+machine as the main subject. Keep the reference's Y2K palette and tactile
+surfaces. Use an eye-level wide shot. No people, text, or logos.
 ```
 
-You do not need to write a detailed generation prompt. The skill guides the agent through reference analysis, concept selection, prompting, generation, and visual review.
+Say “prompt only” if you plan to generate the image yourself. The skill also returns a ready-to-paste prompt when a suitable image tool is unavailable. It includes your ratio and any instructions for attaching a reference or edit target. You can bring the rendered image back for review.
 
 ### 3. Refine the result
 
@@ -147,15 +137,33 @@ natural side angle or occlusion.
 
 By default, the original reference guides a fresh interpretation. Explicitly selecting a generated result for editing tells the agent to preserve its successful elements while making the requested correction.
 
+### Use without installing a skill
+
+Attach a reference image and paste this request into a chat that can inspect it. Change the ratio or add your own constraints before sending.
+
+```text
+Reimagine the attached image as a new 16:9 image. Identify what makes the
+reference work, then carry forward its broad visual category, mood,
+and style. Invent a different subject, setting, action, and composition
+that capture the same appeal. Give the scene a clear focal point, a
+readable light direction, and a believable cue of motion. Omit text,
+logos, and watermarks.
+
+If you have a suitable image tool, generate the image and inspect it
+against the brief. Otherwise give me a one-sentence concept and one
+complete, ready-to-paste image prompt, including the 16:9 ratio. Say
+separately whether I should attach the reference in the generator.
+```
+
 ## 🔄 How the workflow works
 
 1. **Read the reference:** identify its category, style, visual energy, and central creative idea.
 2. **Choose what to preserve:** define a small set of traits that explain its appeal.
 3. **Design a new concept:** explore different subjects, relationships, environments, and compositions.
-4. **Generate and review:** assess structural difference, aesthetic appeal, and execution quality.
+4. **Generate or deliver the prompt:** review structural difference, aesthetic appeal, and execution quality once a rendered image is available.
 5. **Revise with feedback:** address the cause of a weak result and retain accepted decisions.
 
-The default workflow preserves the broad image category and lets environments and still-life scenes stand on their own, without adding people or animals just to provide scale or story. When people are needed, it favors small, visually subordinate figures with faces that are difficult to identify. Ask explicitly for a close portrait or clear face to override this preference.
+The default workflow preserves the broad image category and keeps one visual center legible through a local brightness or color difference. It gives the focal subject room on all four sides, uses a readable light direction, and includes a visible element that could move. Palette intensity, subject scale, and face visibility follow the scene and shot. Environments and still-life scenes can stand on their own.
 
 Text and logos are omitted unless requested. Providing a reference with only an aspect ratio requests a fresh reimagining in that format; it does not request a crop, resize, or outpaint of the original scene.
 
@@ -164,8 +172,9 @@ Text and logos are omitted unless requested. Providing a reference with only an 
 | File | Purpose |
 | --- | --- |
 | [SKILL.md](SKILL.md) | Core instructions and the complete creative workflow. |
-| [agents/openai.yaml](agents/openai.yaml) | Codex display name and default invocation prompt. |
+| [agents/openai.yaml](agents/openai.yaml) | Optional Codex display name and default invocation prompt. |
 | [references/originality-playbook.md](references/originality-playbook.md) | Guidance for transforming concepts and recognizable relationships. |
 | [references/visual-quality.md](references/visual-quality.md) | Aesthetic defaults, composition guidance, and physical coherence checks. |
+| [references/cinematic-reference-guide.md](references/cinematic-reference-guide.md) | Practical examples of shot scale, directional light, motion, and subject separation. |
 | [references/validation-checklist.md](references/validation-checklist.md) | Review criteria for generated images. |
 | [examples/](examples/) | Reference-to-result examples from real skill use. |

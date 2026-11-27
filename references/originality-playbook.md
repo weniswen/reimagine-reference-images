@@ -25,7 +25,7 @@
 | Collage/poster | Handmade layering, scale rhythm, paper logic | Copied motifs, typography, or layout map |
 | Product/still life | Object-led focus and material precision | Unrequested people or lifestyle story |
 
-If the user explicitly requests a category change, follow it. Human-led does not require portrait-sized people: the standing preference in SKILL.md keeps figures small and faces incidental unless explicitly overridden.
+If the user explicitly requests a category change, follow it. Match figure scale and face visibility to what carries the image. An expression can lead a close portrait, while posture, gesture, or placement can lead a wide human-centered scene.
 
 ## 2. Transformation distance
 
@@ -94,11 +94,10 @@ A compact planning record is sufficient:
 
 Use this record during candidate selection and generation. It prevents both cosmetic copying and unrelated novelty. The goal is an equivalent aesthetic payoff delivered through a distinct visual system, not maximum difference for its own sake.
 
-Calibration examples (evidence, not output templates):
+Apply the checks to any subject or medium:
 
-- A brown fluffy cat becoming a brown fluffy ferret failed the subject-appearance gate despite new pose and setting; red velvet-like flowers becoming another red velvet-like cultivar failed for the same reason.
-- A turtle in shimmering shallows becoming an egret in shimmering shallows passed some subject changes but failed the environment/mechanism gate: water and caustics still defined the image.
-- Replacing the latter with a butterfly on dry curved grass was judged “much better”: transmitted wing light and stem movement carried lightness and translucency through another support system and environment. This endorses the transfer logic, not butterflies, grasslands, backlighting, or its exact palette as future defaults.
+- If a subject's color, surface, and silhouette dominate recognition, change the bundle even when the pose, setting, or species changes.
+- If shimmering water defines the image, changing the animal leaves the main visual effect tied to the same environment. A new scene could convey translucency through light passing through thin leaves or fabric.
 
 ## 5. Subject continuity safeguards
 
@@ -109,11 +108,11 @@ Calibration examples (evidence, not output templates):
 - Check recent generations in the conversation and avoid repeating the same demographic profile without a source-based reason.
 - Preserve playful, bratty, awkward, glamorous, rebellious, deadpan, cute, or eccentric energy instead of smoothing it into calm maturity.
 - Treat face visibility and identifiability as independent from life stage, presentation, and attitude. A subject can remain youthful, masculine, feminine, glamorous, rebellious, or playful while appearing in profile, from behind, at smaller scale, or through a meaningful occlusion.
-- If a user says the subject's appearance is `not my type` but likes the image, do not infer a preferred demographic. First reduce facial prominence or identifiability. Ask only when the user explicitly wants a different appearance.
+- Apply appearance feedback to the identified issue, such as expression, visibility, or prominence. Avoid inferring a demographic preference or automatically reducing face visibility from ambiguous feedback.
 
 ## 5a. Appearance de-emphasis patterns
 
-Use physically motivated methods that still contribute to the design:
+When reduced visibility suits the brief or resolves specific feedback, use physically motivated methods that contribute to the design:
 
 - turn the head or body into a side/back view;
 - let hair, a gesture, foreground action, or a concept-relevant prop obscure part of the face;
@@ -185,23 +184,17 @@ Do not pursue originality by violating physics. A new mechanism must remain inte
 
 ### Sensation is not a reusable object template
 
-Compare not only subjects but the mechanism across recent outputs. Giant fabric kite over water -> spiral fabric sculpture in a canyon repeats an airy textile installation and was rejected. Softness can instead arise from selective motion blur, reflection, depth of field, weather or translucency in a different subject family. Do not automatically reuse any of those alternatives either.
+Compare the mechanisms across recent outputs. An airborne cloth shape and a fabric sculpture can both rely on the same sweeping textile gesture. Consider how selective motion blur, reflection, depth of field, weather, or translucency could deliver softness in a different subject family.
 
-Changing subject category is not mandatory: flowers can remain flowers, but redesign a defining palette/material bundle as well as arrangement. A new flower species with the same wine-red velvet appearance failed. Preserve the emotional effect of color or tactility rather than the exact hue and surface.
+Flowers can remain flowers. If red velvet-like petals dominate the reference, redesign the hue and surface response as well as the arrangement to carry an equivalent emotional effect.
 
-### Calibrated examples from user feedback
+### Examples of structural changes
 
-- A landscape plus “16:9” requires a new landscape concept. Extending the same river, trees, and granite cliff fails. Changing geography, season, or light is useful only if the dominant arrangement also changes.
-- Moving a hiking line from a coastal meadow to an alpine ridge was only marginally accepted. Do not make “same group following a path in new scenery” the default reconstruction.
-- A row of six patterned trouser legs reimagined as four friends drifting on patterned pool floats was positively received for changing count, activity, viewpoint, and spatial organization while retaining graphic style. The lesson is freedom to redesign group relationships, not a mandatory four-person pool template.
-- Replacing a warehouse computer scene with aquarium repairs still failed when dim light, rear-facing people, and an industrial mood survived. A new object or setting cannot rescue a copied camera/light relationship.
-
-- Airy wetland spoonbills were positively received for soft motion and layered optics; the following large snow-hare scene was rejected for weak environmental presence, bland color and insufficient tension. Praise for softness does not authorize shrinking the environment or washing out color.
-- Red saltmarsh with tiny crossing deer was acceptable for environment-led scale and stronger color; it is not a mandate to add animals to landscapes.
-- Raccoons making a laundry-trolley getaway were praised for creative animal interaction and a new environment. Preserve this freedom to invent a causal joke, not a recurring trolley or laundromat recipe.
-- The colorful hillside textile market was called a good image but rejected for repeating the harbor reference's format and surroundings. The overhead book-market correction was then rejected as monotonous. Originality and beauty must both pass.
-- Burgundy calla lilies were considered attractive but still too close to the reference's burgundy velvety flowers. Blue translucent irises were only moderately accepted, not established as a universal floral style.
-- Do not label an unreviewed output as a user-approved example.
+- **Landscape and aspect ratio.** A landscape with a request for `16:9` calls for a fresh landscape. If a river, tree line, and cliff form its defining arrangement, give the new landscape a different visual route and focal feature.
+- **Group rhythm.** A line of people on a path can inspire a group converging around one shared action. Change how the figures relate to each other, the environment, and the camera while retaining their visual rhythm.
+- **Camera and light.** A change of location can preserve too much if a rear-facing group, dim overhead light, and compartmentalized industrial space still dominate. Rebuild the way the camera and light reveal the action.
+- **Softness and scale.** Carry softness through layered atmosphere, optical separation, or movement. Let the scale and color of the environment support the focal event.
+- **Playful action.** Build animal humor around a new cause and visible consequence. Choose the setting and props that make the action believable in that scene.
 
 ## 10. Anti-copy boundaries
 
